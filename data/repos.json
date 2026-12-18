@@ -1,5 +1,16 @@
 [
   {
+    "name": "apple-signin-replica",
+    "description": null,
+    "language": "HTML",
+    "homepage": "",
+    "html_url": "https://github.com/slzcn/apple-signin-replica",
+    "topics": [],
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "pushed_at": "2026-12-17T12:27:05Z"
+  },
+  {
     "name": "echo-hall",
     "description": "赛博风实时聊天空间 · 进来即聊 · MQTT over WebSocket",
     "language": "JavaScript",
